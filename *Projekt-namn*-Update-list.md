@@ -1,3 +1,3 @@
 # Updates
 
-// Skapad med tanke att fylla i updates samt vad vi håller på med.
+// Skapad med tanke att fylla i updates och vad vi håller på med här.
