@@ -8,7 +8,7 @@ The platform will consist of two parts.
 1. A simple UI that will consist of information about Coderdojo Helsingborg location, what we do, and how to get there. Both in Swedish, English, and Ukrainian.
 2. A way to sign up for newsletters that will consist of information that we can write to help inform what is going on; how to start living in Sweden; How to continue their lives in a safe way.
 ### What you can do/contribute?
-This is a completely open source project. With that said and PR or enhancements are very welcome and encouraged.
+This is a completely open source project. With that said any PR or enhancements are very welcome and encouraged.
 _no code in repo yet (to be populated once we have organised)_   
 ### Our way forward...
 This is not just a fixed site or idea for only this war on democracy but on all of democracy so this can be used as a template for anyone who wants to use our project for other purposes. 
